@@ -39,7 +39,7 @@
         <PackageReference Include="System.IO.Packaging" Version="8.0.1" />
         <PackageReference Include="Microsoft.Windows.Compatibility" Version="8.0.10" />
         <!-- Reads the manifest winget download writes beside a staged installer -->
-        <PackageReference Include="YamlDotNet" Version="16.3.0" Condition="'$(WINHANCE_YAMLDOTNET_ASSEMBLY)' == ''" />
+        <PackageReference Include="YamlDotNet" Version="18.1.2" Condition="'$(WINHANCE_YAMLDOTNET_ASSEMBLY)' == ''" />
         <!-- Packaging compiles and tests the pinned source before signing its output. -->
         <Reference Include="YamlDotNet" Condition="'$(WINHANCE_YAMLDOTNET_ASSEMBLY)' != ''">
             <HintPath>$(WINHANCE_YAMLDOTNET_ASSEMBLY)</HintPath>
